@@ -4,7 +4,8 @@
 
 ## 下载
 
-- 安装包：`foobar2000_v2.26.4_X64_Binbin Music Studio汉化版.exe`
+- 安装包原名：`foobar2000_v2.26.4_X64_Binbin Music Studio汉化版.exe`
+- GitHub Release 附件名（GitHub 会自动规范空格与中文）：`foobar2000_v2.26.4_X64_Binbin.Music.Studio.exe`（与原名文件内容一致）
 - 大小：34,420,039 字节（约 32.8 MB）
 - SHA-256：`BF6BEF5F25EDB2150C9188A77FEB8D9DBCE4B0FAD8C54D2E176D50B16241A0DF`
 - 发布页：[GitHub Releases](../../releases)
