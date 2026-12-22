@@ -6,8 +6,8 @@
 
 | 版本 | 安装包文件名 | GitHub Release 附件名 | 大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| 64 位（x64） | `foobar2000_v2.26.4_X64_Binbin Music Studio汉化版.exe` | `foobar2000_v2.26.4_X64_Binbin.Music.Studio.exe` | 34,420,472 字节（约 32.8 MB） | `6FAC324427BB8BAF4F443F4DBF6E403630A23BC478B868758F2EBF76AC765C99` |
-| 32 位（x86） | `foobar2000_v2.26.4_X86_Binbin Music Studio汉化版.exe` | `foobar2000_v2.26.4_X86_Binbin.Music.Studio.exe` | 23,507,117 字节（约 22.4 MB） | `CE39926031DC33BF81E3AC53CFD87CDB77B97A8769987AC26EE1E16A9D8883BD` |
+| 64 位（x64） | `foobar2000_v2.26.4_X64_CN_Binbin Music Studio.exe` | `foobar2000_v2.26.4_X64_CN_Binbin.Music.Studio.exe` | 34,420,472 字节（约 32.8 MB） | `6FAC324427BB8BAF4F443F4DBF6E403630A23BC478B868758F2EBF76AC765C99` |
+| 32 位（x86） | `foobar2000_v2.26.4_X86_CN_Binbin Music Studio.exe` | `foobar2000_v2.26.4_X86_CN_Binbin.Music.Studio.exe` | 23,507,117 字节（约 22.4 MB） | `CE39926031DC33BF81E3AC53CFD87CDB77B97A8769987AC26EE1E16A9D8883BD` |
 
 - 发布页：[GitHub Releases](../../releases)
 - 说明：GitHub Release 会自动规范附件名中的空格与中文，附件与本地原名文件内容一致；64 位与 32 位使用独立安装目录与组件目录，可按需选择下载，也支持并存安装。
